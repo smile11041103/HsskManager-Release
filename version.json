@@ -1,8 +1,8 @@
 ﻿{
-    "version":  "1.2.3",
-    "url":  "https://github.com/smile11041103/HsskManager-Release/releases/download/v1.2.3/HsskManager_Setup_1.2.3.exe",
-    "sha256":  "1C91CF89AC0D0A1FA7A718FF2768DF56815A2887FF84C073C5C0432A40FC45AC",
-    "size":  60043566,
+    "version":  "1.2.4",
+    "url":  "https://github.com/smile11041103/HsskManager-Release/releases/download/v1.2.4/HsskManager_Setup_1.2.4.exe",
+    "sha256":  "EC5B74E747161F7BF9BC6B37376F15F1AFFBE4433D3CD79918E4A1DD59C1295A",
+    "size":  60105902,
     "mandatory":  false,
-    "notes":  "HsskManager 1.2.3"
+    "notes":  "HsskManager 1.2.4"
 }
